@@ -1,0 +1,33 @@
+.hello {
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    background-color: #b11781;
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+    gap: 3px;
+    flex-direction: column;
+    font-family:Arial, Helvetica, sans-serif;
+    color: #ffffff;
+
+    h2 {
+        font-size: 15px;
+        font-weight: normal;
+    }
+
+    button {
+        border: 1px solid #f5d0d8;
+        padding: 12px;
+        background-color: #fce8ec;
+        color: #b11781;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: transform 0.2s ease;
+
+        &:hover {
+            transform: scale(1.10);
+        }
+    }
+
+}

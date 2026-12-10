@@ -1,0 +1,27 @@
+.fondo {
+    width: 75%;
+    max-width: 1000px;
+    min-height: 520px;
+    display: flex;
+    margin: auto;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.contenedor,
+.hola {
+    width: 50%;
+    transition: transform 0.8s ease-in-out;
+}
+
+.hola {
+    z-index: 2;
+}
+
+.contenedor.active {
+    transform: translateX(100%);
+}
+
+.hola.active {
+    transform: translateX(-100%);
+}
